@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "842670507235",
+    "firebase_url": "https://ehustle-91584-default-rtdb.firebaseio.com",
+    "project_id": "ehustle-91584",
+    "storage_bucket": "ehustle-91584.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:842670507235:android:9ddd8e5fb0d4930af671d6",
+        "android_client_info": {
+          "package_name": "com.grayy.ehustle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuTLfItKPejfCAHN5DaN_6URuB8wn5yBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
